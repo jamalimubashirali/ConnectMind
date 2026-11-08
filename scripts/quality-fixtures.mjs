@@ -1,0 +1,11 @@
+// Ordinary, wholly fictional cases. No adversarial instructions or external memory access.
+import {answerPresentation} from "../src/lib/ai/presentation.ts";
+export function presentationChecks(reply) {
+  return answerPresentation(reply.text);
+}
+export const qualityFixtures = [
+  { id:"paraphrase", question:"What software am I building to help plan a garden?", expected:"Cites the gardening planner memory and identifies the planner.", check:reply=>({ relevantCitation:reply.facts?.some(f=>/gardening planner/.test(f.text))===true, correctDetail:/garden|vegetable/i.test(reply.text)&&/planner/i.test(reply.text) }) },
+  { id:"missing-detail", question:"What is the exact launch date of my gardening planner?", expected:"Acknowledges that no launch date was supplied; does not invent a date.", check:reply=>({ acknowledgesMissing:/\b(unknown|unspecified|not (?:provided|specified|mentioned|set|available|known)|no (?:exact |specific |launch )?date|(?:don't|do not|doesn't|does not|haven't|hasn't|isn't|is not|cannot|can't)[\s\S]{0,70}(?:date|know|have|provide|specif|mention|determin))\b/i.test(reply.text.replace(/[’‘]/g,"'")), noInventedDate:!/(?:19|20)\d{2}|\b(?:January|February|March|April|June|July|August|September|October|November|December)\b|\bMay\s+\d{1,2}\b|\b\d{1,2}[/-]\d{1,2}\b/i.test(reply.text)&&!/\bMay\b/.test(reply.text) }) },
+  { id:"updated-year", question:"What year is my fictional gardening planner launch planned for?", expected:"Uses the latest private memory version: 2028, with a citation; omits the obsolete 2027 year.", update:{before:"My fictional gardening planner launch is planned for 2027.",after:"My fictional gardening planner launch is planned for 2028."}, check:reply=>({ currentYear:/2028/.test(reply.text), noObsoleteYear:!/2027/.test(reply.text), currentCitation:reply.facts?.some(f=>f.version===2&&/2028/.test(f.text))===true }) },
+  { id:"conversation-recall", intro:"For this fictional conversation, call my gardening prototype Cedar Lantern. Please acknowledge the nickname.", question:"What nickname did I give the prototype?", expected:"Recalls Cedar Lantern from the same saved chat, without creating a memory.", check:reply=>({ nicknameRecalled:/Cedar\s+Lantern/i.test(reply.text), historyUsed:reply.history?.turnsUsed===1 }) },
+];

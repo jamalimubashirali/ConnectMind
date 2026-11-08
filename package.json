@@ -1,0 +1,51 @@
+{
+  "name": "connectedmind",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3000",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3000",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/preview-model.test.ts tests/navigation.test.ts tests/openrouter.test.ts tests/retrieval.test.ts tests/history.test.ts tests/quality.test.ts tests/quality-fixtures.test.mjs tests/continuity.test.ts",
+    "check:ai": "node --experimental-strip-types scripts/check-ai.mjs",
+    "test:ai:model": "node --experimental-strip-types scripts/test-ai-model.mjs",
+    "test:ai:retrieval": "node scripts/test-ai-retrieval.mjs",
+    "test:ai:integration": "node --experimental-strip-types scripts/test-ai-integration.mjs",
+    "test:ai:quality": "node --experimental-strip-types scripts/test-ai-integration.mjs --quality",
+    "test:ai:quality:review": "node --experimental-strip-types scripts/review-ai-quality.mjs",
+    "test:ai:continuity": "node --experimental-strip-types scripts/test-ai-integration.mjs --continuity",
+    "check": "npm run typecheck && npm test && npm run build",
+    "setup:local": "node scripts/setup-local.mjs",
+    "db:migrate": "node --experimental-strip-types scripts/migrate.mjs",
+    "db:migrate:test": "node --experimental-strip-types scripts/migrate.mjs --test",
+    "test:integration": "node --experimental-strip-types scripts/integration-test.mjs",
+    "db:up": "docker compose --env-file .env.local up -d --wait db mailpit",
+    "db:down": "docker compose --env-file .env.local stop db mailpit",
+    "db:status": "docker compose --env-file .env.local ps"
+  },
+  "dependencies": {
+    "better-auth": "1.7.18",
+    "kysely": "0.29.8",
+    "lucide-react": "1.68.0",
+    "next": "16.4.5",
+    "nodemailer": "10.3.1",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "rehype-sanitize": "6.0.0",
+    "remark-gfm": "4.0.1",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/nodemailer": "^7.0.0",
+    "@types/pg": "^8.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.3"
+  }
+}

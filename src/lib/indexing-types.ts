@@ -1,0 +1,1 @@
+export type IndexProgress = { enabled: boolean; indexed: number; total: number; pending: number; state: "ready" | "pending" | "processing" | "backoff" | "busy"; retryAfter: string | null; notice: string | null };

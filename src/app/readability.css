@@ -1,0 +1,112 @@
+/* Readability refinements from desktop and mobile review. */
+@media(max-width:820px){.sidebar{visibility:hidden}.sidebar.mobile-open{visibility:visible}}
+.greeting>p{font-size:13px;color:#718064}
+.welcome-card p{font-size:12px;color:#687b59}
+.welcome-tag{font-size:9px;color:#667e51}
+.eyebrow{color:#6c815a}
+.prompt-grid strong{font-size:12px;color:#415a37}
+.prompt-grid>button>span:last-child{font-size:10px;color:#6e815d}
+.prompt-grid>button{padding:16px 14px}
+.composer textarea{font-size:14px;color:#3d5733}
+.composer textarea::placeholder{color:#7b8d6b}
+.scope-button{font-size:11px;color:#687f55}
+.composer-note{font-size:10px;color:#718564;line-height:1.6}
+.recent-row strong{font-size:12px;color:#4b653f}
+.recent-row small{font-size:10px;color:#738764}
+.section-heading h3{font-size:13px;color:#4d683e}
+.text-button.muted{font-size:10px;color:#647e51}
+.review-nudge strong{font-size:11px;color:#597849}
+.review-nudge>span>span{font-size:10px;color:#738765}
+.context-intro{font-size:12px;color:#6d815f}
+.context-summary strong{font-size:12px;color:#4c693d}
+.context-summary small{font-size:10px;color:#738865}
+.context-category-list>button{font-size:12px;color:#617c4d;padding:11px 1px}
+.context-category-list>button>span:last-child{font-size:10px;color:#7a8f6a}
+.context-link{font-size:11px;color:#607e4b}
+.section-heading.compact h3{font-size:12px;color:#5f7b4c}
+.shared-person strong{font-size:12px;color:#536f42}
+.shared-person strong>span{font-size:10px;color:#72875f}
+.shared-person small{font-size:10px;color:#6f855e}
+.context-assurance h4{font-size:12px;color:#5b7846}
+.context-assurance p{font-size:11px;color:#6d855b;line-height:1.8}
+.context-assurance button{font-size:10px;color:#5f7e49}
+.context-footer{font-size:10px;color:#738964}
+.preview-strip,.preview-strip>span:first-child{color:#5e744d}
+.preview-strip .preview-detail{font-size:10px;color:#6a7e5a}
+.preview-strip>button{font-size:10px}
+.preview-label{font-size:11px;color:#667d53}
+.account-button{font-size:12px}
+.breadcrumbs{font-size:12px}
+.button{font-size:12px;min-height:41px}
+.button.small{font-size:11px;min-height:35px}
+.pill{font-size:10px;color:#687f55}
+.pill.green{color:#5b7c43}
+.pill.amber{color:#8a703c}
+.page-heading p{font-size:13px;color:#6e825d}
+.review-banner strong{font-size:13px;color:#526f3e}
+.review-banner p{font-size:11px;color:#6e855b}
+.tabs button{font-size:12px;color:#738765}
+.tabs button.selected{color:#426331}
+.search-field{min-height:34px}
+.search-field input{font-size:12px;color:#536f41}
+.search-field input::placeholder{color:#7d916c}
+.category-filters button{font-size:11px;color:#6e865a}
+.category-filters button.selected{color:#526f3d}
+.memory-fact{font-size:14px;color:#4e6740}
+.category-label{font-size:11px;color:#677f54}
+.memory-card-bottom{font-size:10px;color:#748968}
+.private-label,.shared-label{color:#617d4e}
+.unpublished-note{font-size:10px;color:#8e7442}
+.suggestion-actions>button{font-size:11px;color:#5d7a47;min-height:33px}
+.shared-source-note{font-size:10px;color:#718861}
+.source-owner{font-size:11px;color:#5d7a49}
+.people-intro strong{font-size:13px;color:#526f3c}
+.people-intro p{font-size:12px;color:#6e865c}
+.person-card h2{color:#486239}
+.person-relation{font-size:11px;color:#738964}
+.person-sharing span{font-size:10px;color:#6d855a}
+.person-sharing strong{font-size:14px;color:#536f3f}
+.person-card>.button{font-size:12px}
+.person-update{font-size:10px;color:#90763f}
+.muted-copy{font-size:11px;color:#70885d}
+.invite-card h3{color:#5f7e46}
+.invite-card p{font-size:12px;color:#748e5d}
+.invite-card strong{font-size:12px;color:#5c7d42}
+.timeline-item h3{font-size:14px;color:#516f3d}
+.timeline-item p{font-size:12px;color:#6e875a}
+.timeline-type,.timeline-item time{font-size:10px;color:#738c5f}
+.activity-explainer p{font-size:12px;color:#688251}
+.activity-explainer strong{color:#4d7038}
+.page-footnote{font-size:11px;color:#6f875e;line-height:1.7}
+.form-label{font-size:12px;color:#5a7944}
+.form-textarea,.form-input,.form-select{font-size:13px;color:#4e6f37}
+.dialog-lead{font-size:13px;color:#64804f}
+.dialog-header h2{color:#355729}
+.info-box p{font-size:12px;color:#637f4d}
+.info-box strong{color:#496d33}
+.dialog-fineprint{font-size:11px;color:#6c8856}
+.help-steps p{font-size:12px;color:#64804f}
+.help-steps strong{color:#476b31}
+.sharing-recipient strong{font-size:13px;color:#4b6c35}
+.sharing-recipient small{font-size:11px;color:#6b8657}
+.sharing-option-category{font-size:11px;color:#617f49}
+.sharing-option-category small{font-size:10px;color:#718b5d}
+.sharing-option-category b{font-size:10px;color:#94783e}
+.sharing-option-text{font-size:13px;color:#526f3e}
+.expiry-field>label{font-size:12px;color:#627f4c}
+.expiry-field .form-select{font-size:12px}
+.withdraw-notice strong{font-size:13px;color:#806039}
+.withdraw-notice p{font-size:12px;color:#8a704e}
+.text-button.danger{font-size:11px;color:#966d4d}
+.message-author{font-size:12px;color:#4a6e34}
+.message-content>p{font-size:14px;color:#526f3d}
+.response-facts p{font-size:14px;color:#4e6b39}
+.response-facts small{font-size:10px;color:#6a8456}
+.message.user .message-content>p{font-size:14px;color:#4b6c35}
+.message-content>p.response-guidance{font-size:13px;color:#657f51}
+.answer-provenance{font-size:10px;color:#718c5c}
+.sample-response{font-size:9px;color:#5f7f45}
+.app-footer{font-size:10px;color:#728764}
+@media(max-width:1020px){.prompt-grid strong{font-size:11px;white-space:normal}.prompt-grid>button>span:last-child{font-size:9px}.scope-button{font-size:10px}.preview-strip>button{font-size:9px}.review-nudge>span>span{display:none}.page-heading p{font-size:12px}}
+@media(max-width:600px){.greeting>p{font-size:12px}.greeting h1{font-size:27px}.welcome-card p{font-size:12px}.prompt-grid strong{font-size:12px;min-height:0}.prompt-grid>button>span:last-child{font-size:10px}.composer textarea{font-size:14px}.scope-button{font-size:10px}.composer-note{font-size:9px}.preview-strip>span:first-child{font-size:9px}.preview-strip>button{font-size:9px}.review-nudge strong{font-size:10px}.recent-row strong{font-size:12px}.recent-row small{font-size:10px}.review-banner p{font-size:11px}.tabs button{font-size:11px}.category-filters button{font-size:10px}.memory-card-bottom{font-size:10px}.person-relation{font-size:11px}.page-footnote{font-size:10px}.dialog-lead{font-size:12px}.sharing-option-text{font-size:12px}.sharing-option-category b{font-size:9px}.sharing-recipient>.pill{font-size:8px}.expiry-field>label{font-size:11px}.message-content>p,.response-facts p,.message.user .message-content>p{font-size:13px}.response-facts small{font-size:10px}.answer-provenance{font-size:9px}.app-footer{font-size:9px}}
+
